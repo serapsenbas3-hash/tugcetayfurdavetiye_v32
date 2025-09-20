@@ -1,0 +1,143 @@
+
+/* --- Page1 improved readability --- */
+.page1{position:relative;overflow:hidden;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px}
+.page1 .bg{position:absolute;inset:0;background-image:url('ahlar_koprusu.png');background-size:cover;background-position:center;filter:blur(6px) brightness(0.95);opacity:0.95;transform:scale(1.02);z-index:1}
+.page1 .content{position:relative;z-index:2;background: rgba(255,255,255,0.78);padding:36px;border-radius:12px;max-width:900px;margin:0 16px;text-align:center}
+.page1 h1{font-size:clamp(36px,6vw,72px);font-weight:700;font-style:italic;color:#000;margin:0}
+.page1 .lead{font-size:clamp(16px,2.4vw,20px);margin-top:18px;font-style:italic;color:#000;line-height:1.6}
+.page1 .scroll{font-family:Calibri, Arial, sans-serif;margin-top:28px;font-size:14px;color:#111;}
+
+/* --- Page3 inputs unified --- */
+.page3 form{width:100%;max-width:360px;margin:0 auto 40px;background:rgba(255,255,255,0.88);padding:18px;border-radius:10px;display:flex;flex-direction:column;gap:10px}
+.page3 input[type="text"], .page3 input[type="number"]{width:100%;height:44px;padding:8px;border:1px solid #ccc;border-radius:6px;font-size:16px;box-sizing:border-box}
+.page3 label{font-weight:600;text-align:left}
+.page3 button{height:44px;display:block;background:green;color:#fff;border:none;border-radius:6px;padding:0 12px;cursor:pointer;font-size:16px}
+
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', serif;
+  scroll-behavior: smooth;
+}
+
+section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#page1 {
+  background: url('ahlar köprüsü.png') no-repeat center center/cover;
+  filter: blur(0px);
+  position: relative;
+}
+
+#page1::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('ahlar köprüsü.png') no-repeat center center/cover;
+  filter: blur(6px) brightness(1.1);
+  opacity: 0.6;
+  z-index: -1;
+}
+
+#page1 h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+  font-style: italic;
+  color: black;
+}
+
+#page1 p {
+  font-size: 1.2em;
+  font-style: italic;
+  color: black;
+  margin: 20px 0;
+}
+
+#page1 .scroll {
+  position: absolute;
+  bottom: 20px;
+  font-size: 0.9em;
+  font-family: Calibri, sans-serif;
+  color: black;
+}
+
+#page2 {
+  background-color: #dfffe0;
+  flex-direction: column;
+}
+
+#page2 h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+#page2 p {
+  margin: 5px 0;
+  font-size: 1.1em;
+}
+
+.button {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1em;
+  margin-top: 15px;
+  display: inline-block;
+}
+
+#countdown {
+  margin-top: 20px;
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+#page3 {
+  background: url('İSTEME.jpg') no-repeat center center/cover;
+  position: relative;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 40px;
+}
+
+#rsvp-form {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 15px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+#rsvp-form label {
+  display: block;
+  margin: 5px 0;
+  font-size: 0.9em;
+  color: black;
+}
+
+#rsvp-form input {
+  padding: 5px;
+  margin: 5px 0 10px 0;
+  width: 200px;
+}
+
+#rsvp-form button {
+  background-color: green;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+}
